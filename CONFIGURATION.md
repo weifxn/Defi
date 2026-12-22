@@ -613,7 +613,7 @@ that window alone.
 | Command | Description | Built-in shortcut |
 | --- | --- | --- |
 | `toggle-floating` | Float the window, or put it back in a column. | `mod-v` |
-| `activate-floating` | Go to the floating windows. | `mod-shift-v` |
+| `activate-floating` | Go to the floating windows, or back to the column you left. | `mod-shift-v` |
 | `focus-floating previous\|next` | Go to the previous or next floating window. | `mod-shift-comma` / `mod-shift-period` |
 | `focus-floating first\|last` | Go to the first or last floating window. | unset |
 | `toggle-scratchpad` | Show or hide the [scratchpad](#scratchpad). | `mod-s` |
